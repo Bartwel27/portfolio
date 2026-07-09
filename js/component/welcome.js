@@ -9,13 +9,13 @@ function Welcome( {devName, srcImg, donateLink} ) {
 					
 					{(devName === "") ? (
 						<p>
-							I'm a programmer who loves to code all time.<br />
+							I'm a programmer who loves to code.<br />
 							I develop android and web applications.<br />
 							I'm bee
 						</p>
 					) : (
 						<p>
-							I'm a programmer who loves to code all time.<br />
+							I'm a programmer who loves to code.<br />
 							I develop android and web applications.<br />
 							I'm {devName}
 						</p>

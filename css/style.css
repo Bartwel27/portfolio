@@ -333,7 +333,7 @@ body {
 		width:350px;
 	}
 	.content .wel-cont .img-illus {
-		margin-top:90px;
+		margin-top:40px;
 		border:0px solid green;
 		max-width:300px;
 	}
@@ -368,6 +368,7 @@ body {
 
 @media (max-width:500px) {
 	.content .wel-cont .msg-cont {
+		max-width:250px;
 		margin-top:80px;
 	}
 	.content .wel-cont .msg-cont .dis-icons-cont {
