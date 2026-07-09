@@ -86,11 +86,13 @@ body {
 }
 .content .wel-cont .msg-cont {
 	width:100%;
-	height:200px;
+	max-width: 300px;
+	/* height:; */
 	max-width:350px;
 	border:0px solid blue;
 	align-self: center;
 	margin:0 auto;
+
 }
 .content .wel-cont .msg-cont h1 {
 	border:0px solid green;
@@ -148,7 +150,7 @@ body {
 	width:100%;
 	max-width:400px;
 	margin:auto;
-	border:0px solid green;
+	border:01px solid green;
 }
 .content .wel-cont .img-illus img {
 	width:100%;
@@ -182,7 +184,7 @@ body {
 }
 .content .about-cont .ab-wrape .ab-txt p {
 	width:100%;
-	font-size: 16px;
+	font-size: 12px;
 }
 .content .about-cont .ab-wrape .ab-img {
 	width:200px;
@@ -327,9 +329,13 @@ body {
 		display:block;
 		margin-top:60px;
 	}
+	.content .wel-cont .msg-cont {
+		width:350px;
+	}
 	.content .wel-cont .img-illus {
 		margin-top:90px;
 		border:0px solid green;
+		max-width:300px;
 	}
 	
 
@@ -361,8 +367,17 @@ body {
 }
 
 @media (max-width:500px) {
+	.content .wel-cont .msg-cont {
+		margin-top:80px;
+	}
+	.content .wel-cont .msg-cont .dis-icons-cont {
+		margin:auto;
+		margin-top:50px;
+		border:0px solid blue;
+
+	}
 	.content .about-cont .ab-wrape .ab-txt {
-		max-width:350px;
+		max-width:300px;
 	}
 
 	.content .skill-set .skill-wrape .skill-class {
